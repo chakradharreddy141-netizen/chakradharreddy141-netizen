@@ -1,50 +1,75 @@
-# I’m Chakri. I build tools for the work you do twice.
+[![Chakri — Tools for the work you do twice. Automation, web and Android.](threads.svg)](https://chakri-automates.vercel.app/)
 
-I’m Chakradhar Reddy, a mathematics student at BITS Pilani and an independent developer in Hyderabad. I build browser tools and automate repetitive work for small teams.
+# Chakradhar Reddy
 
-[Portfolio](https://chakri-automates.vercel.app/) · [Email me](mailto:chakri.automates@gmail.com) · [LinkedIn](https://www.linkedin.com/in/chakradhar-reddy-471877420/) · [Upwork](https://upwork.com/freelancers/chakriautomates)
+I study mathematics at BITS Pilani and build software for small teams. I usually start with a question that sounds obvious until you try to put it in code. **When do two job listings count as the same job?** What should a support bot do when tracking says “delivered” and the customer disagrees?
 
-![A tangle of threads crossing a vermilion sun and straightening into parallel lines](threads.svg)
+**[Explore the portfolio](https://chakri-automates.vercel.app/)** · [Email me](mailto:chakri.automates@gmail.com) · [LinkedIn](https://www.linkedin.com/in/chakradhar-reddy-471877420/) · [Upwork](https://upwork.com/freelancers/chakriautomates)
 
-**[How much of your week goes into one task?](https://chakri-automates.vercel.app/#estimate)**  
-Move two sliders to estimate the hours involved and turn the result into a project brief.
+## Twelve search results. Seven openings.
 
-### Inside my automations
+Six overlapping searches brought back twelve hits in my hiring workflow test. Four URLs appeared twice. Two of the remaining listings had the same employer and title, except one title was in capitals.
 
-I tested three workflows with synthetic data and simulated external services. Follow the decisions and inspect the files each run produced.
+The script kept seven rows. The harder question is whether it should have. A company can hire two developers in different cities. I’d want a requisition ID before letting this rule discard a real opportunity.
 
-| Workflow | Local result |
-| --- | --- |
-| [Email triage](https://chakri-automates.vercel.app/workflows.html#mail) | Six replies produced two threaded drafts and a one-page PDF. |
-| [Résumé intake](https://chakri-automates.vercel.app/workflows.html#intake) | Three PDFs became three five-field payloads. A malformed response stopped at the parser. |
-| [Hiring research](https://chakri-automates.vercel.app/workflows.html#jobs) | Twelve search hits became eight distinct URLs and seven rows in Excel. |
-
-### Three problems I’ve worked on
-
-**What if the tracking page says “delivered” but the parcel is missing?**  
-[North Star](https://www.loom.com/share/c2aea3a5207a46d6b78bfabcabaa3a32) is a support prototype that takes different paths for processing, shipped and delivered orders. The last case gets a follow-up question. [Recording and results →](https://chakri-automates.vercel.app/north-star.html)
-
-**Can a file converter work without seeing your files?**  
-[Purna](https://purna-phi.vercel.app/) runs everyday conversions in your browser using Web Workers and WebAssembly. Heavier jobs have a separate cloud option. [Recording and results →](https://chakri-automates.vercel.app/purna.html)
-
-**What happens when one fare doubles and another halves?**  
-For [APIx](https://airfare-index-engine.vercel.app/), a hackathon project, I used a geometric mean to compare price changes across routes. Try the dashboard with simulated fares. [Recording and results →](https://chakri-automates.vercel.app/apix.html)
+[Replay the decisions](https://chakri-automates.vercel.app/workflows.html#jobs) · [Inspect the workbook](https://chakri-automates.vercel.app/media/sample-jobs.xlsx) · [Read the report](https://chakri-automates.vercel.app/media/job-analysis.txt)
 
 <details>
-<summary>Try the edge cases yourself</summary>
+<summary><strong>Two more workflows · What reaches a human reviewer?</strong></summary>
 
-- [Choose order #333](https://chakri-automates.vercel.app/#support) and tell the bot your parcel is missing.
-- [Convert a drawing](https://chakri-automates.vercel.app/#purna) to WebP and compare the file sizes.
-- [Change the fares](https://chakri-automates.vercel.app/#apix) until the index returns to 100.
+**[Sales inbox](https://chakri-automates.vercel.app/workflows.html#mail)** — Six messages went in. Two interested prospects got drafts linked to their original threads. No replies went out. [Open the one-page report](https://chakri-automates.vercel.app/media/sample-report.pdf).
+
+**[Résumé intake](https://chakri-automates.vercel.app/workflows.html#intake)** — Three sample PDFs became five-field records. Missing phone numbers stayed blank. A fourth, malformed model response stopped the parser before it could create a row. [Inspect the JSON](https://chakri-automates.vercel.app/media/sample-records.json).
 
 </details>
 
-### Android demos
+*All three runs used synthetic inputs and simulated external services. The results describe routing and file handling.*
 
-I also experiment with Android apps. **Fliq** uses the front camera to turn hand gestures into phone controls. **FocusForge** tackles distraction with an app that works entirely offline.
+## A mathematics problem you can drag
 
-[Watch FocusForge](https://chakri-automates.vercel.app/#focusforge) · [Watch Fliq](https://chakri-automates.vercel.app/#fliq) · [Field notes](https://chakri-automates.vercel.app/#lab)
+[![APIx recording switching between time periods and comparing routes](showcase/fares.gif)](https://chakri-automates.vercel.app/apix.html)
 
-### Working together
+**APIx** · Python, FastAPI, SQLite
 
-[Send me a task you repeat](mailto:chakri.automates@gmail.com?subject=Workflow%20project) and the last example that went wrong. That’s usually where I start.
+Double one fare and halve another. With equal weights, the index lands right back at 100. The average ticket price can still fall. [Try it with two sliders](https://chakri-automates.vercel.app/#apix), then see how the [six-route implementation](https://github.com/chakradharreddy141-netizen/airfare-index) handles missing observations.
+
+The recording uses 5,004 simulated fares. I used a screenshot of this same dashboard to test [Purna](https://github.com/chakradharreddy141-netizen/purna), my browser file workbench. The WebP was **55.8% smaller** at the same dimensions. [Compare the chart lettering yourself](https://chakri-automates.vercel.app/purna.html).
+
+## Two Android experiments
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**[FocusForge](https://github.com/chakradharreddy141-netizen/focus-forge)**
+
+What if opening YouTube took seven seconds of deliberate effort?
+
+<a href="https://chakri-automates.vercel.app/#focusforge"><img src="showcase/focus.png" width="205" alt="FocusForge blocking YouTube with a seven-second hold"></a>
+
+[Watch the YouTube block →](https://chakri-automates.vercel.app/#focusforge)
+
+</td>
+<td width="50%" valign="top">
+
+**[Fliq](https://github.com/chakradharreddy141-netizen/Fliq)**
+
+Can a phone tell a thumbs-up from a peace sign as my hand moves?
+
+<a href="https://chakri-automates.vercel.app/#fliq"><img src="showcase/fliq.png" width="205" alt="Fliq detecting a Victory sign on Android 16"></a>
+
+[Watch three signs register →](https://chakri-automates.vercel.app/#fliq)
+
+</td>
+</tr>
+</table>
+
+Recorded on my Android 16 phone. Fliq recognized an open palm, a thumbs-up and a peace sign in this clip. The percentages are per-frame confidence scores.
+
+## Try to break something
+
+- [Enter order #333](https://chakri-automates.vercel.app/#support) and choose **Still missing**. Compare that design experiment with the [original North Star prototype](https://chakri-automates.vercel.app/north-star.html).
+- [Give the résumé parser malformed JSON](https://chakri-automates.vercel.app/workflows.html#intake). See where the record stops.
+- [Change the time spent on one recurring task](https://chakri-automates.vercel.app/#estimate). The calculator turns your numbers into an editable project brief.
+
+**Have a workflow in mind?** [Tell me what you repeat](mailto:chakri.automates@gmail.com?subject=Workflow%20project) and the last time an exception made you start over.
