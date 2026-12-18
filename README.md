@@ -9,6 +9,16 @@ I’m Chakradhar Reddy, a mathematics student at BITS Pilani and an independent 
 **[How much of your week goes into one task?](https://chakri-automates.vercel.app/#estimate)**  
 Move two sliders to estimate the hours involved and turn the result into a project brief.
 
+### Inside my automations
+
+I tested three workflows with synthetic data and simulated external services. Follow the decisions and inspect the files each run produced.
+
+| Workflow | Local result |
+| --- | --- |
+| [Email triage](https://chakri-automates.vercel.app/workflows.html#mail) | Six replies produced two threaded drafts and a one-page PDF. |
+| [Résumé intake](https://chakri-automates.vercel.app/workflows.html#intake) | Three PDFs became three five-field payloads. A malformed response stopped at the parser. |
+| [Hiring research](https://chakri-automates.vercel.app/workflows.html#jobs) | Twelve search hits became eight distinct URLs and seven rows in Excel. |
+
 ### Three problems I’ve worked on
 
 **What if the tracking page says “delivered” but the parcel is missing?**  
@@ -29,11 +39,11 @@ For [APIx](https://airfare-index-engine.vercel.app/), a hackathon project, I use
 
 </details>
 
-### On my workbench
+### Android demos
 
 I also experiment with Android apps. **Fliq** uses the front camera to turn hand gestures into phone controls. **FocusForge** tackles distraction with an app that works entirely offline.
 
-[Explore the illustrated field notes](https://chakri-automates.vercel.app/#lab)
+[Watch FocusForge](https://chakri-automates.vercel.app/#focusforge) · [Watch Fliq](https://chakri-automates.vercel.app/#fliq) · [Field notes](https://chakri-automates.vercel.app/#lab)
 
 ### Working together
 
