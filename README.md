@@ -2,17 +2,23 @@
 
 # Chakradhar Reddy
 
-I study mathematics at BITS Pilani and build software for small teams. I usually start with a question that sounds obvious until you try to put it in code. **When do two job listings count as the same job?** What should a support bot do when tracking says “delivered” and the customer disagrees?
+I’m Chakri, a mathematics student at BITS Pilani. I build automation for small teams, browser tools and Android apps.
 
 **[Explore the portfolio](https://chakri-automates.vercel.app/)** · [Email me](mailto:chakri.automates@gmail.com) · [LinkedIn](https://www.linkedin.com/in/chakradhar-reddy-471877420/) · [Upwork](https://upwork.com/freelancers/chakriautomates)
 
-## Twelve search results. Seven openings.
+## Three rows a URL match would drop
 
-Six overlapping searches brought back twelve hits in my hiring workflow test. Four URLs appeared twice. Two of the remaining listings had the same employer and title, except one title was in capitals.
+Four job listings shared a link. Each had a different employer and title. Here’s what would survive a spreadsheet cleanup on the same 13 records.
 
-The script kept seven rows. The harder question is whether it should have. A company can hire two developers in different cities. I’d want a requisition ID before letting this rule discard a real opportunity.
+| Keep one row per… | Retained | Discarded |
+| --- | ---: | ---: |
+| URL | 10 | 3 |
+| Employer | 12 | 1 |
+| Employer and title | 13 | 0 |
 
-[Replay the decisions](https://chakri-automates.vercel.app/workflows.html#jobs) · [Inspect the workbook](https://chakri-automates.vercel.app/media/sample-jobs.xlsx) · [Read the report](https://chakri-automates.vercel.app/media/job-analysis.txt)
+I’d flag shared links for review and check requisition IDs before merging. Across two separate lead lists, I also found **33 distinct hostnames in 33 rows**. That tells me where exact matching stops being useful.
+
+**[Try the three rules →](https://chakri-automates.vercel.app/workflows.html#benchmark)** · [Synthetic hiring workflow](https://chakri-automates.vercel.app/workflows.html#jobs)
 
 <details>
 <summary><strong>Two more workflows · What reaches a human reviewer?</strong></summary>
@@ -23,7 +29,7 @@ The script kept seven rows. The harder question is whether it should have. A com
 
 </details>
 
-*All three runs used synthetic inputs and simulated external services. The results describe routing and file handling.*
+*The table uses aggregate counts from saved records. The email, résumé and hiring replays use synthetic data.*
 
 ## A mathematics problem you can drag
 
