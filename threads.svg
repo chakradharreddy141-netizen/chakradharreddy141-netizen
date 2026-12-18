@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title">
 <title id="title">Chakri — Tools for the work you do twice.</title>
-<defs><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" fill="#c9c3b4"/></pattern></defs>
+<style>@media(prefers-reduced-motion:no-preference){g[stroke] path{animation:draw 2s ease-out;stroke-dasharray:1700}@keyframes draw{from{stroke-dashoffset:1700}to{stroke-dashoffset:0}}}</style><defs><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" fill="#c9c3b4"/></pattern></defs>
 <rect width="1200" height="380" fill="#faf8f1"/><rect x="600" y="22" width="600" height="338" fill="url(#dots)"/>
 <circle cx="972" cy="151" r="112" fill="#eb4b22"/>
 <g fill="none" stroke="#20211d" stroke-width="1.45"><path d="M 606 226.0 C 740 226.0 720.0 36.0 845.0 52.0 S 1060 345.0 888 333.0 C 716 321.0 804 68.0 960 155.0 S 1090 204.0 1220 203.0"/>
