@@ -12,13 +12,13 @@ Move two sliders to estimate the hours involved and turn the result into a proje
 ### Three problems I’ve worked on
 
 **What if the tracking page says “delivered” but the parcel is missing?**  
-[North Star](https://www.loom.com/share/c2aea3a5207a46d6b78bfabcabaa3a32) is a support prototype that takes different paths for processing, shipped and delivered orders. The last case gets a follow-up question.
+[North Star](https://www.loom.com/share/c2aea3a5207a46d6b78bfabcabaa3a32) is a support prototype that takes different paths for processing, shipped and delivered orders. The last case gets a follow-up question. [Recording and results →](https://chakri-automates.vercel.app/north-star.html)
 
 **Can a file converter work without seeing your files?**  
-[Purna](https://purna-phi.vercel.app/) runs everyday conversions in your browser using Web Workers and WebAssembly. Heavier jobs have a separate cloud option.
+[Purna](https://purna-phi.vercel.app/) runs everyday conversions in your browser using Web Workers and WebAssembly. Heavier jobs have a separate cloud option. [Recording and results →](https://chakri-automates.vercel.app/purna.html)
 
 **What happens when one fare doubles and another halves?**  
-For [APIx](https://airfare-index-engine.vercel.app/), a hackathon project, I used a geometric mean to compare price changes across routes. Try the dashboard with simulated fares.
+For [APIx](https://airfare-index-engine.vercel.app/), a hackathon project, I used a geometric mean to compare price changes across routes. Try the dashboard with simulated fares. [Recording and results →](https://chakri-automates.vercel.app/apix.html)
 
 <details>
 <summary>Try the edge cases yourself</summary>
