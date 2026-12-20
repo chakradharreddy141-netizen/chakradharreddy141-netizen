@@ -27,7 +27,9 @@ I combined two exports containing 18 and 15 rows. After standardizing case and r
 
 <p align="center"><a href="https://chakri-automates.vercel.app/#android"><img src="showcase/android.gif" width="464" alt="Android 16 recordings. FocusForge pauses YouTube on the left while Fliq detects three hand signs on the right."></a></p>
 
-**[FocusForge](https://github.com/chakradharreddy141-netizen/focus-forge)** · On the left, opening YouTube brings up a seven-second hold. I wanted enough time to ask whether I meant to open it. [Watch the block](https://chakri-automates.vercel.app/#focusforge).
+**[FocusForge](https://github.com/chakradharreddy141-netizen/focus-forge) · Android 2.0.1** — On the left, a seven-second hold gives me time to reconsider opening YouTube. When I only want to avoid Shorts, I can leave regular videos alone.
+
+The timer, schedules and weekly review run offline. I tested an in-place upgrade from 1.8.0 to 2.0.1 on an emulator. My Shorts rule, 15-minute timer setting, focus history and 65 XP survived. [Explore the screens](https://chakri-automates.vercel.app/#focusforge) · [Download the signed APK](https://github.com/chakradharreddy141-netizen/focus-forge/releases/download/v2.0.1/FocusForge-v2.0.1.apk)
 
 **[Fliq](https://github.com/chakradharreddy141-netizen/Fliq)** · On the right, the front camera recognizes an open palm, a thumbs-up and a peace sign. The percentages show confidence for individual frames. [Watch the gestures](https://chakri-automates.vercel.app/#fliq).
 
